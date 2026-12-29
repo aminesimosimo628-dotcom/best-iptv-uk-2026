@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aminesimosimo628-dotcom.github.io/best-iptv-uk-2026/sitemap.xml
